@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>قصر الرياض | فندق فاخر للإقامة الملكية</title>
+
+    <!-- Google Fonts - IBM Plex Sans Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.7-dist/css/bootstrap.min.css"
+    />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="./fontawesome-free-7.0.0-web/css/all.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <!-- Glassmorphism Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+      <div class="container">
+        <a
+          class="navbar-brand fw-bold d-flex align-items-center gap-2"
+          href="#"
+        >
+          <i class="fas fa-crown gold-accent"></i>
+          <span class="brand-text">قصر الرياض</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto gap-3">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">الرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#rooms">الأجنحة</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#amenities">المرافق</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experiences">التجارب</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">تواصل معنا</a>
+            </li>
+          </ul>
+          <div class="d-flex gap-2">
+            <a href="#" class="btn btn-outline-light btn-sm rounded-pill px-4">تسجيل الدخول</a>
+            <a href="#" class="btn btn-gold btn-sm rounded-pill px-4">احجز الآن</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Search Bar -->
+    <section class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="container text-center">
+          <p class="hero-subtitle mb-3">فندق فاخر من فئة الخمس نجوم</p>
+          <h1 class="hero-title mb-4">
+            تجربة إقامة<br>
+            <span class="gold-text">ملكية</span> بامتياز
+          </h1>
+          <p class="hero-description mb-5">
+            استمتع بأجواء الفخامة والرقي في قلب الرياض، حيث يلتقي الأصالة بالحداثة
+          </p>
+        </div>
+      </div>
+
+      <!-- Floating Search Bar -->
+      <div class="search-container">
+        <div class="container">
+          <div class="search-box glass-card">
+            <div class="row g-3 align-items-center">
+              <div class="col-lg-4 col-md-6">
+                <div class="search-field">
+                  <label class="search-label">
+                    <i class="fas fa-map-marker-alt gold-accent me-2"></i>
+                    الوجهة
+                  </label>
+                  <input type="text" class="form-control search-input" placeholder="اختر وجهتك">
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-6">
+                <div class="search-field">
+                  <label class="search-label">
+                    <i class="fas fa-calendar-alt gold-accent me-2"></i>
+                    التاريخ
+                  </label>
+                  <input type="text" class="form-control search-input" placeholder="تاريخ الوصول - المغادرة">
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-6">
+                <div class="search-field">
+                  <label class="search-label">
+                    <i class="fas fa-user-friends gold-accent me-2"></i>
+                    الضيوف
+                  </label>
+                  <select class="form-select search-input">
+                    <option>ضيف واحد</option>
+                    <option>ضيفان</option>
+                    <option>عائلة (3-4)</option>
+                    <option>مجموعة (5+)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-6">
+                <button class="btn btn-primary btn-search w-100">
+                  <i class="fas fa-search me-2"></i>
+                  بحث
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Rooms Section -->
+    <section id="rooms" class="py-5 rooms-section">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <p class="section-subtitle">أجنحة فاخرة</p>
+          <h2 class="section-title">اختر <span class="gold-text">تجربتك</span> المفضلة</h2>
+          <p class="section-description">
+            أجنحة مصممة بعناية لتلبي أرقى الأذواق، مع إطلالات خلابة وخدمات استثنائية
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Room Card 1 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="experience-card">
+              <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&h=400&fit=crop" alt="الجناح الملكي">
+                <div class="card-badge available">متاح</div>
+                <div class="card-overlay">
+                  <button class="btn btn-light btn-view">عرض التفاصيل</button>
+                </div>
+              </div>
+              <div class="card-content">
+                <div class="card-header">
+                  <h3 class="card-title">الجناح الملكي</h3>
+                  <div class="card-rating">
+                    <i class="fas fa-star"></i>
+                    <span>4.9</span>
+                  </div>
+                </div>
+                <p class="card-description">
+                  جناح فاخر بمساحة 120م² مع إطلالة بانورامية على المدينة
+                </p>
+                <div class="card-features">
+                  <span class="feature-tag"><i class="fas fa-bed"></i> سرير كينج</span>
+                  <span class="feature-tag"><i class="fas fa-bath"></i> حمام خاص</span>
+                  <span class="feature-tag"><i class="fas fa-wifi"></i> واي فاي</span>
+                </div>
+                <div class="card-footer">
+                  <div class="card-price">
+                    <span class="price">2,500</span>
+                    <span class="currency">ريال / ليلة</span>
+                  </div>
+                  <button class="btn btn-book">احجز الآن</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Room Card 2 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="experience-card">
+              <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600&h=400&fit=crop" alt="جناح النخبة">
+                <div class="card-badge available">متاح</div>
+                <div class="card-overlay">
+                  <button class="btn btn-light btn-view">عرض التفاصيل</button>
+                </div>
+              </div>
+              <div class="card-content">
+                <div class="card-header">
+                  <h3 class="card-title">جناح النخبة</h3>
+                  <div class="card-rating">
+                    <i class="fas fa-star"></i>
+                    <span>4.8</span>
+                  </div>
+                </div>
+                <p class="card-description">
+                  تجربة إقامة فاخرة مع حوض استحمام جاكوزي وخدمة الغرف 24 ساعة
+                </p>
+                <div class="card-features">
+                  <span class="feature-tag"><i class="fas fa-bed"></i> سرير كينج</span>
+                  <span class="feature-tag"><i class="fas fa-hot-tub"></i> جاكوزي</span>
+                  <span class="feature-tag"><i class="fas fa-concierge-bell"></i> خدمة الغرف</span>
+                </div>
+                <div class="card-footer">
+                  <div class="card-price">
+                    <span class="price">1,800</span>
+                    <span class="currency">ريال / ليلة</span>
+                  </div>
+                  <button class="btn btn-book">احجز الآن</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Room Card 3 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="experience-card">
+              <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=400&fit=crop" alt="الجناح العائلي">
+                <div class="card-badge available">متاح</div>
+                <div class="card-overlay">
+                  <button class="btn btn-light btn-view">عرض التفاصيل</button>
+                </div>
+              </div>
+              <div class="card-content">
+                <div class="card-header">
+                  <h3 class="card-title">الجناح العائلي</h3>
+                  <div class="card-rating">
+                    <i class="fas fa-star"></i>
+                    <span>4.7</span>
+                  </div>
+                </div>
+                <p class="card-description">
+                  مساحة واسعة للعائلات مع غرفتي نوم منفصلتين وصالة استقبال
+                </p>
+                <div class="card-features">
+                  <span class="feature-tag"><i class="fas fa-bed"></i> 2 غرف نوم</span>
+                  <span class="feature-tag"><i class="fas fa-couch"></i> صالة</span>
+                  <span class="feature-tag"><i class="fas fa-child"></i> ملعب أطفال</span>
+                </div>
+                <div class="card-footer">
+                  <div class="card-price">
+                    <span class="price">3,200</span>
+                    <span class="currency">ريال / ليلة</span>
+                  </div>
+                  <button class="btn btn-book">احجز الآن</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="py-5 amenities-section">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <p class="section-subtitle">مرافق استثنائية</p>
+          <h2 class="section-title">لحظات <span class="gold-text">لا تُنسى</span></h2>
+          <p class="section-description">
+            استمتع بمجموعة متكاملة من المرافق العالمية المصممة لراحتك واسترخائك
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="amenity-card">
+              <div class="amenity-icon">
+                <i class="fas fa-swimming-pool"></i>
+              </div>
+              <h3 class="amenity-title">المسبح اللانهائي</h3>
+              <p class="amenity-description">
+                مسبح على السطح مع إطلالة بانورامية 360 درجة على المدينة
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="amenity-card">
+              <div class="amenity-icon">
+                <i class="fas fa-spa"></i>
+              </div>
+              <h3 class="amenity-title">المنتجع الصحي</h3>
+              <p class="amenity-description">
+                تجارب علاجية فاخرة مع أخصائيين معتمدين من حول العالم
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="amenity-card">
+              <div class="amenity-icon">
+                <i class="fas fa-utensils"></i>
+              </div>
+              <h3 class="amenity-title">مطعم النجمة</h3>
+              <p class="amenity-description">
+                تجربة طعام حاصلة على نجمة ميشلان مع أشهر الطهاة
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="amenity-card">
+              <div class="amenity-icon">
+                <i class="fas fa-dumbbell"></i>
+              </div>
+              <h3 class="amenity-title">مركز اللياقة</h3>
+              <p class="amenity-description">
+                معدات رياضية حديثة مع مدربين شخصيين على مدار الساعة
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="amenity-card">
+              <div class="amenity-icon">
+                <i class="fas fa-glass-cheers"></i>
+              </div>
+              <h3 class="amenity-title">اللاونج الفاخر</h3>
+              <p class="amenity-description">
+                أجواء راقية لمشروبات فاخرة وقهوة مختصة من حول العالم
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="amenity-card">
+              <div class="amenity-icon">
+                <i class="fas fa-concierge-bell"></i>
+              </div>
+              <h3 class="amenity-title">الكونسيرج</h3>
+              <p class="amenity-description">
+                خدمة استقبال شخصية لتنظيم رحلاتك وحجوزاتك الخاصة
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Gallery Section -->
+    <section id="experiences" class="py-5 gallery-section">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <p class="section-subtitle">لحظات من الفخامة</p>
+          <h2 class="section-title">استكشف <span class="gold-text">عالمنا</span></h2>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-lg-6">
+            <div class="gallery-item large">
+              <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&h=600&fit=crop" alt="الردهة الرئيسية">
+              <div class="gallery-overlay">
+                <h4>الردهة الرئيسية</h4>
+                <p>فخامة التصميم الكلاسيكي</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="gallery-item">
+                  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop" alt="المطعم">
+                  <div class="gallery-overlay">
+                    <h4>المطعم</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="gallery-item">
+                  <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=300&fit=crop" alt="المنتجع">
+                  <div class="gallery-overlay">
+                    <h4>المنتجع</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="gallery-item">
+                  <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&h=300&fit=crop" alt="الصالة الرياضية">
+                  <div class="gallery-overlay">
+                    <h4>الصالة الرياضية</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="gallery-item">
+                  <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=300&fit=crop" alt="الجناح">
+                  <div class="gallery-overlay">
+                    <h4>الجناح الفاخر</h4>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5 testimonials-section">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <p class="section-subtitle">آراء نزلائنا</p>
+          <h2 class="section-title">تجارب <span class="gold-text">حقيقية</span></h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "تجربة لا تُنسى! الخدمة كانت استثنائية والموقع مثالي. بالتأكيد سأعود مرة أخرى."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">
+                  <span>أ</span>
+                </div>
+                <div class="author-info">
+                  <h5>أحمد السالم</h5>
+                  <p>زائر من الرياض</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "أفضل فندق أقمت فيه على الإطلاق. الجناح الملكي كان مذهلاً والإطلالة خلابة."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">
+                  <span>ن</span>
+                </div>
+                <div class="author-info">
+                  <h5>نورة العتيبي</h5>
+                  <p>زائرة من دبي</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "المطعم حاصل على نجمة ميشلان والطعام كان لا يُصدق. تجربة فاخرة بكل معنى الكلمة."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">
+                  <span>م</span>
+                </div>
+                <div class="author-info">
+                  <h5>محمد القحطاني</h5>
+                  <p>زائر من جدة</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 cta-section">
+      <div class="container">
+        <div class="cta-box">
+          <div class="row align-items-center">
+            <div class="col-lg-8">
+              <h2 class="cta-title">استمتع بإقامة ملكية مع خصم 20%</h2>
+              <p class="cta-description">
+                احجز إقامتك الآن واحصل على خصم خاص للحجوزات المبكرة مع إفطار مجاني
+              </p>
+            </div>
+            <div class="col-lg-4 text-lg-start mt-4 mt-lg-0">
+              <a href="#" class="btn btn-gold btn-lg rounded-pill px-5">
+                احجز الآن
+                <i class="fas fa-arrow-left me-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="footer-brand">
+              <i class="fas fa-crown gold-accent"></i>
+              <span class="brand-text">قصر الرياض</span>
+            </div>
+            <p class="footer-description">
+              وجهتك الأولى للإقامة الفاخرة في قلب الرياض، حيث يلتقي الأصالة بالحداثة في تجربة لا تُنسى.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h5 class="footer-title">روابط سريعة</h5>
+            <ul class="footer-links">
+              <li><a href="#">الرئيسية</a></li>
+              <li><a href="#rooms">الأجنحة</a></li>
+              <li><a href="#amenities">المرافق</a></li>
+              <li><a href="#experiences">التجارب</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h5 class="footer-title">الخدمات</h5>
+            <ul class="footer-links">
+              <li><a href="#">المنتجع الصحي</a></li>
+              <li><a href="#">المطاعم</a></li>
+              <li><a href="#">الفعاليات</a></li>
+              <li><a href="#">الأعراس</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4">
+            <h5 class="footer-title">تواصل معنا</h5>
+            <ul class="footer-contact">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <span>طريق الملك فهد، الرياض، المملكة العربية السعودية</span>
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <span dir="ltr">+966 11 123 4567</span>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i>
+                <span>info@riyadhpalace.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>جميع الحقوق محفوظة © 2025 قصر الرياض. تصميم فاخر بعناية.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="./bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
